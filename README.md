@@ -18,3 +18,11 @@ Os ativos visuais são cópias dos originais do projeto. Os downloads continuam 
 Uma iniciativa da AnnITech.
 
 Desenvolvido por Juan Pablo {O'P4nd4}.
+
+## Internacionalização
+
+O portal oferece páginas estáticas em [português](https://annitech-br.github.io/annios/pt-br/), [inglês](https://annitech-br.github.io/annios/en/), [espanhol](https://annitech-br.github.io/annios/es/), [francês](https://annitech-br.github.io/annios/fr/) e [Kiswahili](https://annitech-br.github.io/annios/sw/).
+
+A raiz detecta o idioma do navegador e respeita a preferência selecionada. A navegação entre idiomas funciona sem JavaScript; o JavaScript opcional salva a preferência e realiza o redirecionamento inicial. Os metadados hreflang e o sitemap descrevem as páginas localizadas.
+
+As versões localizadas incluem o manifesto, o guia de instalação e um resumo executivo do white paper. O documento científico integral de referência continua em português no repositório annios-downloads; os resumos não são traduções integrais. As traduções, particularmente a de Kiswahili, precisam de revisão humana especializada antes de campanhas internacionais. A interface da ISO Alpha 11 permanece em português brasileiro.

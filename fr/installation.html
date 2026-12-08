@@ -1,4 +1,25 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guide d’installation | ANNiOS</title><link rel="canonical" href="https://annitech-br.github.io/annios/fr/installation.html"><link rel="stylesheet" href="../site.css"><link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=1">
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ANNiOS">
+<meta property="og:title" content="Guide d’installation | ANNiOS">
+<meta property="og:description" content="Distribution GNU/Linux brésilienne. Logiciel libre, réemploi responsable des ordinateurs et inclusion numérique.">
+<meta property="og:url" content="https://annitech-br.github.io/annios/fr/installation.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://annitech-br.github.io/annios/site-assets/panda.jpg">
+<meta property="og:image:secure_url" content="https://annitech-br.github.io/annios/site-assets/panda.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="629">
+<meta property="og:image:height" content="427">
+<meta property="og:image:alt" content="Mascotte officielle d’ANNiOS">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="sw_KE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guide d’installation | ANNiOS">
+<meta name="twitter:description" content="Distribution GNU/Linux brésilienne. Logiciel libre, réemploi responsable des ordinateurs et inclusion numérique.">
+<meta name="twitter:image" content="https://annitech-br.github.io/annios/site-assets/panda.jpg">
+<meta name="twitter:image:alt" content="Mascotte officielle d’ANNiOS"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guide d’installation | ANNiOS</title><link rel="canonical" href="https://annitech-br.github.io/annios/fr/installation.html"><link rel="stylesheet" href="../site.css"><link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=1">
 </head><body><main class="docpage"><nav class="doc-nav"><a href="./">Accueil</a><a href="manifesto.html">Manifeste ANNiOS Lite</a><a href="installation.html">Guide d’installation</a><a href="white-paper.html">Livre blanc — résumé exécutif</a></nav><h1>Guide d’installation</h1><p><a href="https://sourceforge.net/projects/annios/files/Lite/0.1-alpha11/">SourceForge — ISO / SHA256SUMS</a> · <a href="https://github.com/annitech-br/annios-downloads/issues">GitHub Issues</a></p><section><h2>Avant de commencer</h2><p>Alpha 11 est expérimentale. Les essais automatisés ont confirmé l’installation graphique et le démarrage du disque installé dans une machine virtuelle BIOS. L’installation UEFI, l’audio sur matériel physique et la revue visuelle complète restent à valider. Sauvegardez vos fichiers et préparez un support de récupération. Utilisez uniquement les fichiers officiels ; ne testez pas d’abord sur votre ordinateur principal.</p></section>
 <section id="integrity"><h2>Vérifier l’ISO</h2><p>Téléchargez l’ISO complète et SHA256SUMS depuis le même dossier officiel. Sous Windows, exécutez les commandes ci-dessous dans le dossier de téléchargement et comparez les empreintes. Sous Linux, exécutez sha256sum -c SHA256SUMS. Si elles diffèrent, n’utilisez pas l’ISO. Une somme de contrôle n’est pas une signature numérique.</p><pre><code>Get-FileHash -Algorithm SHA256 .\annios-lite-0.1-alpha11-amd64.iso
 Get-Content .\SHA256SUMS</code></pre><pre><code>sha256sum -c SHA256SUMS</code></pre></section>
